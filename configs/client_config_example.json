@@ -1,0 +1,42 @@
+{
+  "client_name": "Embedding Service Client",
+  "api_endpoints": {
+    "local_development": {
+      "base_url": "http://localhost:5000/v1",
+      "api_key": "sk-your-api-key-here",
+      "model": "text-embedding-ada-002",
+      "timeout": 30
+    },
+    "production": {
+      "base_url": "https://your-domain.com/api/v1",
+      "api_key": "sk-prod-api-key-here",
+      "model": "text-embedding-ada-002",
+      "timeout": 60
+    }
+  },
+  "embedding_settings": {
+    "dimensions": 1024,
+    "normalize": true,
+    "batch_size": 32
+  },
+  "http_settings": {
+    "timeout": 30,
+    "max_retries": 3,
+    "retry_delay": 1.0,
+    "connection_pool_size": 10
+  },
+  "usage_examples": {
+    "python_openai": {
+      "description": "使用OpenAI Python SDK",
+      "code": "from openai import OpenAI\n\nclient = OpenAI(\n    base_url='http://localhost:5000/v1',\n    api_key='sk-your-api-key-here'\n)\n\nresponse = client.embeddings.create(\n    input='Your text here',\n    model='text-embedding-ada-002'\n)\nembeddings = response.data[0].embedding"
+    },
+    "curl_request": {
+      "description": "使用curl命令",
+      "code": "curl http://localhost:5000/v1/embeddings \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer sk-your-api-key-here\" \\\n  -d '{\n    \"input\": \"Your text here\",\n    \"model\": \"text-embedding-ada-002\"\n  }'"
+    },
+    "javascript_fetch": {
+      "description": "使用JavaScript fetch API",
+      "code": "const response = await fetch('http://localhost:5000/v1/embeddings', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer sk-your-api-key-here'\n  },\n  body: JSON.stringify({\n    input: 'Your text here',\n    model: 'text-embedding-ada-002'\n  })\n});\n\nconst data = await response.json();\nconsole.log(data.data[0].embedding);"
+    }
+  }
+}

@@ -61,6 +61,15 @@ local_settings.py
 db.sqlite3
 db.sqlite3-journal
 
+# Project specific log files
+logs/
+*.log
+service_runtime.log
+
+# Database files (excluding db.sqlite3 which is already covered)
+*.db
+!client_config_example.json  # Keep example config but ignore actual configs
+
 # Flask stuff:
 instance/
 .webassets-cache
@@ -144,6 +153,10 @@ ENV/
 env.bak/
 venv.bak/
 
+# Gradio specific files
+.gradio/
+certificate.pem
+
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -153,6 +166,12 @@ venv.bak/
 
 # mkdocs documentation
 /site
+
+# Model cache and download directories
+models/
+.cache/
+.hub/
+.snapshots/
 
 # mypy
 .mypy_cache/
@@ -205,3 +224,18 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project specific additions for embedding server
+# Ignore model cache and temporary files
+.models/
+.model_cache/
+.model_downloads/
+
+# Configuration and runtime files
+.config/
+.runtime/
+.tmp/
+
+# Lock files
+*.lock
+!.gitignore  # Ensure .gitignore itself is not ignored

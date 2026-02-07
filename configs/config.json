@@ -1,0 +1,83 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false,
+    "threaded": true
+  },
+  "gradio": {
+    "host": "0.0.0.0",
+    "port": 7860,
+    "share": false,
+    "auth": null
+  },
+  "key_management": {
+    "host": "localhost",
+    "port": 7863,
+    "share": false,
+    "auth": null
+  },
+  "access_urls": {
+    "external": {
+      "api_service": "http://192.168.3.2:5000",
+      "web_ui": "http://192.168.3.2:7860"
+    },
+    "local": {
+      "key_management": "http://localhost:7863"
+    }
+  },
+  "model": {
+    "name": "Qwen/Qwen3-Embedding-4B",
+    "device": "auto",
+    "max_length": 512,
+    "normalize_embeddings": true,
+    "cache_dir": "./models"
+  },
+  "api": {
+    "openai_compatible": {
+      "base_url": "http://localhost:5000/v1",
+      "api_key": "sk-your-api-key-here",
+      "model_id": "text-embedding-ada-002",
+      "organization": null,
+      "timeout": 30
+    }
+  },
+  "embedding": {
+    "dimensions": 1024,
+    "batch_size": 32,
+    "pooling_method": "mean",
+    "normalize": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "embedding_server.log",
+    "max_bytes": 10485760,
+    "backup_count": 5
+  },
+  "cors": {
+    "enabled": true,
+    "origins": [
+      "*"
+    ],
+    "methods": [
+      "GET",
+      "POST",
+      "OPTIONS"
+    ],
+    "headers": [
+      "Content-Type",
+      "Authorization"
+    ]
+  },
+  "rate_limiting": {
+    "enabled": false,
+    "requests_per_minute": 60,
+    "burst_limit": 10
+  },
+  "health_check": {
+    "enabled": true,
+    "endpoint": "/health",
+    "interval": 30
+  }
+}

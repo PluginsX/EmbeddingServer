@@ -1,0 +1,28 @@
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/config.json
+  out=config.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/model.safetensors
+  out=model.safetensors
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/tokenizer.json
+  out=tokenizer.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/tokenizer_config.json
+  out=tokenizer_config.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/vocab.json
+  out=vocab.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/merges.txt
+  out=merges.txt
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/special_tokens_map.json
+  out=special_tokens_map.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/README.md
+  out=README.md
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/sentencepiece.bpe.model
+  out=sentencepiece.bpe.model
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/quantization_config.json
+  out=quantization_config.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/generation_config.json
+  out=generation_config.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/added_tokens.json
+  out=added_tokens.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/config_sentence_transformers.json
+  out=config_sentence_transformers.json
+https://hf-mirror.com/Qwen/Qwen3-Embedding-4B/resolve/main/modules.json
+  out=modules.json

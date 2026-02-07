@@ -1,0 +1,69 @@
+# EmbeddingServer project dependencies
+# Used for deployment and environment configuration
+
+# Deep learning framework
+torch>=2.4.0
+torchvision>=0.19.0
+torchaudio>=2.4.0
+
+# Transformers and Sentence Transformers
+transformers>=4.51.0
+sentence-transformers>=2.7.0
+
+# Web service frameworks
+flask>=2.3.0
+flask-cors>=4.0.0
+gradio>=4.0.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+
+# Data processing and visualization
+numpy>=1.24.0,<2.0
+pandas>=2.0.0
+plotly>=5.0.0
+scikit-learn>=1.0.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Logging and configuration
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# HTTP client
+requests>=2.31.0
+
+# Hugging Face ecosystem
+huggingface-hub>=0.20.0
+tokenizers>=0.15.0
+safetensors>=0.4.0
+
+# Async and concurrency
+anyio>=3.4.0
+
+# Web related
+jinja2>=3.1.0
+werkzeug>=2.3.0
+click>=8.0.0
+
+# Development tools
+pytest>=7.4.0
+black>=23.0.0
+
+# Image processing
+pillow>=10.0.0
+
+# File locking
+filelock>=3.0.0
+
+# Type checking and utilities
+typing-extensions>=4.0.0
+
+# Other common libraries
+tqdm>=4.64.0
+regex>=2022.0.0
+
+# Additional dependencies for project functionality
+openpyxl>=3.1.0  # Excel file handling for API key management
+matplotlib>=3.7.0  # Plotting support
+seaborn>=0.12.0  # Advanced plotting
